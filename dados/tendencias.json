@@ -1,1 +1,66 @@
-{"atualizadoEm":"2026-12-21","origem":"Pesquisa diária do Alfred das 9h","tendencias":[{"data":"2026-12-09","exemplo":false,"fonte":"Google Trends/Google Brasil, blog, lista divulgada em 02/12/2026; Arena Centauro, guias publicados em 09/12/2026","id":"presente-natal-ultima-hora-treino-2026-12-21","justificativa":"Google Brasil: 34% só começa a comprar presentes em dezembro e quase metade não sabia o que escolher no começo do mês. Centauro publicou guias de presente para quem treina com dry fit e shorts de secagem rápida. Pauta urgente para o kit JM na promo, sem prometer prazo de entrega. Volume de roupa de academia no Trends Explore: não encontrei.","nota":90,"status":"Selecionada","titulo":"Presente de Natal de última hora para quem treina, a 4 dias do Natal"},{"data":"2026-12-18","exemplo":false,"fonte":"TikTok Shop Brasil via TokConnect, semana de 12 a 18/12/2026","id":"kit-bermudas-dry-fit-tiktok-shop-2026-12-21","justificativa":"4º entre roupas masculinas na semana, cerca de R$284 mil e 13 mil unidades estimadas, -19% vs semana anterior. Estimativa de terceiros, não dado oficial do TikTok. Demanda forte por shorts dry fit em rotação; JM tem preto, marinho e cinza na promo até 31/12.","nota":88,"status":"Selecionada","titulo":"Kit de bermudas dry fit em poliamida com elastano entre os mais vendidos masculinos do TikTok Shop Brasil"},{"data":"2026-12-20","exemplo":false,"fonte":"Instagram @hope.oficial 16/12/2026 e @vivacefitness 20/12/2026; Marcolli 17/12/2026","id":"conjunto-terroso-bordo-marrom-2026-12-21","justificativa":"Carrossel de conjunto bordô canelado com 110 curtidas e 23 comentários; vitrine de conjuntos terrosos em 20/12. JM não tem bordô: ponte honesta é o conjunto marrom M/G, sem GG.","nota":82,"status":"Selecionada","titulo":"Conjunto terroso bordô/marrom em vitrine de dezembro, fora do preto de sempre"},{"data":"2026-12-17","exemplo":false,"fonte":"Instagram @joicymaromba, 17/12/2026","id":"treino-pernas-casa-conjunto-marinho-2026-12-21","justificativa":"Treino de pernas em casa com garrafa de água como peso: 2,7 mil curtidas e 76 comentários. Pauta de fim de ano com academia em horário reduzido; ponte para conjunto top+short marinho M/G.","nota":80,"status":"Selecionada","titulo":"Treino de pernas em casa com conjunto marinho e peso improvisado"},{"data":"2026-12-17","exemplo":false,"fonte":"YouTube Shorts, vídeos de cerca de 16 e 17/12/2026, busca de 21/12/2026","id":"shorts-dry-fit-bolso-ziper-celular-2026-12-21","justificativa":"Kit com 3 bermudas dry fit destacando bolso com zíper para o celular. Não confirmar esse bolso nos shorts JM sem conferir a peça; usar como pergunta, não promessa.","nota":76,"status":"Aguardando análise","titulo":"Shorts dry fit com bolso de zíper para o celular não cair no treino"},{"data":"2026-12-20","exemplo":false,"fonte":"TikTok/Instagram via Volume (tryvolume.app), medição de 20/12/2026","id":"duas-versoes-lado-a-lado-fitness-2026-12-21","justificativa":"547 posts medidos: demonstrações rápidas com repetições na tela tipicamente 23x o alcance habitual. Reels cancelados na JM: adaptar só como carrossel comparativo.","nota":74,"status":"Aguardando análise","titulo":"Duas versões lado a lado e demonstração rápida com repetições na tela no fitness"}]}
+{
+  "atualizadoEm": "2026-12-22",
+  "origem": "Pesquisa diária do Alfred das 9h",
+  "tendencias": [
+    {
+      "id": "shorts-2em1-tiktok-dezembro-2026-12-22",
+      "titulo": "Shorts 2 em 1 secagem rápida é o item de moda masculina mais vendido de dezembro no TikTok Shop Brasil",
+      "fonte": "TikTok Shop Brasil via SoldTrack, dezembro até 21/12/2026",
+      "data": "2026-12-21",
+      "nota": 92,
+      "justificativa": "Cerca de 22.178 vendas estimadas de 1 a 21/12, 1º na moda masculina. JM tem shorts 2 em 1 marinho/preto R$39,90 fora da promoção. Estimativa de terceiros.",
+      "status": "Selecionada",
+      "exemplo": false
+    },
+    {
+      "id": "busca-presente-pico-vespera-2026-12-22",
+      "titulo": "Busca por presente concentra em 20 a 24/12, com pico na véspera de Natal",
+      "fonte": "Google Trends analisado pela ProspectIA, publicado 16/12/2026",
+      "data": "2026-12-16",
+      "nota": 90,
+      "justificativa": "24/12 foi o pico em 4 dos 5 anos analisados; 21% a 30% do interesse da temporada cabe em 20-24/12. Volume de roupa de academia no Trends: não encontrei.",
+      "status": "Selecionada",
+      "exemplo": false
+    },
+    {
+      "id": "legging-bolsos-tiktok-2026-12-22",
+      "titulo": "Legging cintura alta com bolsos laterais entre os esportivos mais vendidos do TikTok Shop Brasil",
+      "fonte": "TikTok Shop Brasil via TokConnect, 12 a 18/12/2026",
+      "data": "2026-12-18",
+      "nota": 84,
+      "justificativa": "Cerca de R$258 mil e 9 mil unidades estimadas na semana. JM tem top+legging preto/marrom R$65,90 M/G; não confirmar bolso na peça JM.",
+      "status": "Selecionada",
+      "exemplo": false
+    },
+    {
+      "id": "kit-dryfit-revezamento-instagram-2026-12-22",
+      "titulo": "Kit dry-fit para revezar na semana domina vitrines de 21 e 22/12",
+      "fonte": "Instagram @achadinhos_dagrasiele_mariia e @corefitof 21/12/2026; @afiliadadashopee46 22/12/2026",
+      "data": "2026-12-22",
+      "nota": 82,
+      "justificativa": "Kit 5 camisetas dryfit, conjuntos masculinos e kit camisa+shorts em 2 dias. Ângulo de revezamento para o kit JM R$72,90 na promo.",
+      "status": "Selecionada",
+      "exemplo": false
+    },
+    {
+      "id": "calca-jogger-elastano-tiktok-2026-12-22",
+      "titulo": "Calça jogger elastano de academia entre os mais vendidos masculinos de dezembro",
+      "fonte": "TikTok Shop Brasil via SoldTrack, dezembro até 21/12/2026",
+      "data": "2026-12-21",
+      "nota": 80,
+      "justificativa": "Cerca de 13.798 vendas estimadas, 6º na moda masculina. JM tem calça elastano preto/marinho R$48,90 fora da promoção.",
+      "status": "Selecionada",
+      "exemplo": false
+    },
+    {
+      "id": "kit-dryfit-youtube-2026-12-22",
+      "titulo": "Vídeos curtos de kit shorts e camisetas dry-fit secagem rápida na semana de 16/12",
+      "fonte": "YouTube Shorts, cerca de 16/12/2026",
+      "data": "2026-12-16",
+      "nota": 74,
+      "justificativa": "Kit 3 shorts secagem rápida e kit camisetas dry-fit. Visualizações: não encontrei. Adaptar só como carrossel, Reels cancelados.",
+      "status": "Aguardando análise",
+      "exemplo": false
+    }
+  ]
+}
