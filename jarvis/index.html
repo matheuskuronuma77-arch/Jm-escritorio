@@ -9,42 +9,74 @@ h1{letter-spacing:8px;color:#4dd8ff;text-shadow:0 0 20px #00bfff;margin:24px 0 4
 .me{background:#0a3a5c;margin-left:auto}.jarvis{background:#062033;border:1px solid #145a80}
 .row{display:flex;gap:8px;width:min(680px,92vw);margin-bottom:12px}input{flex:1;padding:13px;border-radius:12px;border:1px solid #1b6b96;background:#04182b;color:#dff6ff}
 button{padding:13px 18px;border-radius:12px;border:0;background:#00a8e8;color:white;font-weight:bold;cursor:pointer}
-details{width:min(680px,92vw);margin-bottom:24px;opacity:.9}summary{cursor:pointer;color:#7fdcff}</style></head>
+details{width:min(680px,92vw);margin-bottom:24px;opacity:.85}summary{cursor:pointer;color:#7fdcff;font-size:13px}</style></head>
 <body><h1>J.A.R.V.I.S.</h1><div class="sub">JUST A RATHER VERY INTELLIGENT SYSTEM</div>
 <div id="orb" title="Toque para falar"></div><div id="status">Toque no círculo e fale, senhor.</div>
 <div id="chat"></div>
 <div class="row"><input id="txt" placeholder="Ou escreva aqui..."><button id="send">Enviar</button></div>
-<details><summary>Chave Anthropic (opcional, respostas inteligentes)</summary>
-<p style="font-size:13px">A chave fica salva só neste navegador (localStorage), nunca vai para o GitHub. Sem chave, respondo hora, data, saudações e abro sites.</p>
+<details><summary>Avançado (opcional)</summary>
+<p style="font-size:13px">Funciono 100% sem chave, senhor. Se um dia tiver uma chave Anthropic, ela fica salva só neste navegador.</p>
 <div class="row"><input id="key" type="password" placeholder="sk-ant-..."><button id="saveKey">Salvar</button></div></details>
 <script>
 const chat=document.getElementById('chat'),statusEl=document.getElementById('status'),orb=document.getElementById('orb');
 let history=[];
 function add(text,who){const d=document.createElement('div');d.className='msg '+who;d.textContent=text;chat.appendChild(d);chat.scrollTop=chat.scrollHeight;}
 function speak(text){add(text,'jarvis');try{const u=new SpeechSynthesisUtterance(text);u.lang='pt-BR';u.rate=1.02;u.pitch=.85;orb.classList.add('speaking');u.onend=()=>orb.classList.remove('speaking');speechSynthesis.cancel();speechSynthesis.speak(u);}catch(e){}}
-const sites={youtube:'https://youtube.com',google:'https://google.com',instagram:'https://instagram.com',github:'https://github.com',whatsapp:'https://web.whatsapp.com'};
+const sites={youtube:'https://youtube.com',google:'https://google.com',instagram:'https://instagram.com/jmimports.sports',github:'https://github.com',whatsapp:'https://web.whatsapp.com',site:'https://jmoficialimports.lovable.app',loja:'https://jmoficialimports.lovable.app'};
+const piadas=['Por que o programador confunde Halloween com Natal? Porque OCT 31 é igual a DEC 25, senhor.','O que o zero disse para o oito? Belo cinto, senhor.','Por que a camisa dry fit nunca fica triste? Porque ela seca as lágrimas rápido, senhor.','Qual é o cúmulo da rapidez? Dar a volta na mesa e pegar você mesmo, senhor.'];
+function norm(s){return s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');}
+function calc(s){
+ let e=s.replace(/quanto e|calcule|calcula|resultado de/g,'').replace(/vezes|multiplicado por/g,'*').replace(/dividido por/g,'/').replace(/mais/g,'+').replace(/menos/g,'-').replace(/,/g,'.').replace(/[^0-9+\-*/(). %]/g,'').trim();
+ if(!/\d/.test(e)||!/[+\-*/%]/.test(e))return null;
+ try{const v=Function('"use strict";return('+e+')')();if(typeof v==='number'&&isFinite(v))return 'O resultado é '+String(Math.round(v*100)/100).replace('.',',')+', senhor.';}catch(err){}
+ return null;
+}
+function reminders(){try{return JSON.parse(localStorage.getItem('jarvis_lembretes')||'[]');}catch(e){return[];}}
+function saveReminders(r){localStorage.setItem('jarvis_lembretes',JSON.stringify(r));}
 async function localAnswer(q){
- const s=q.toLowerCase();const now=new Date();
- if(/que horas|hora/.test(s))return 'São '+now.toLocaleTimeString('pt-BR',{hour:'2-digit',minute:'2-digit'})+', senhor.';
- if(/que dia|data|hoje/.test(s))return 'Hoje é '+now.toLocaleDateString('pt-BR',{weekday:'long',day:'numeric',month:'long',year:'numeric'})+', senhor.';
- if(/^(oi|olá|ola|bom dia|boa tarde|boa noite)/.test(s))return 'Olá, senhor. Sistemas online. Em que posso ajudar?';
- if(/quem é você|seu nome/.test(s))return 'Sou o J.A.R.V.I.S., seu assistente pessoal, senhor.';
+ const s=norm(q),now=new Date();
+ if(/que horas|sao quantas|hora agora/.test(s))return 'São '+now.toLocaleTimeString('pt-BR',{hour:'2-digit',minute:'2-digit'})+', senhor.';
+ if(/que dia|data de hoje|dia e hoje/.test(s))return 'Hoje é '+now.toLocaleDateString('pt-BR',{weekday:'long',day:'numeric',month:'long',year:'numeric'})+', senhor.';
+ if(/^(oi|ola|bom dia|boa tarde|boa noite|e ai|fala)/.test(s))return 'Olá, senhor. Sistemas online, sem gastar um token. Em que posso ajudar?';
+ if(/como voce esta|tudo bem/.test(s))return 'Operando a 100%, senhor. E o senhor, como está?';
+ if(/quem e voce|seu nome|o que voce e/.test(s))return 'Sou o J.A.R.V.I.S., seu assistente pessoal local, senhor. Rodo direto no seu celular.';
+ if(/o que voce sabe|o que voce faz|ajuda|comandos/.test(s))return 'Sei dizer hora e data, fazer contas, abrir sites, pesquisar no Google, guardar lembretes, contar piada e responder preços da JM Imports, senhor. É só pedir.';
+ if(/obrigado|valeu/.test(s))return 'Às ordens, senhor.';
  if(/encerrar|desligar|tchau/.test(s))return 'Desligando. Até logo, senhor.';
- for(const k in sites){if(s.includes('abrir '+k)||s.includes('abre '+k)){window.open(sites[k],'_blank');return 'Abrindo o '+k+', senhor.';}}
- if(/pesquisar|busca|procura/.test(s)){const term=q.replace(/.*(pesquisar|busca|procura)\s*/i,'');window.open('https://google.com/search?q='+encodeURIComponent(term),'_blank');return 'Pesquisando '+term+', senhor.';}
+ if(/piada|me faz rir/.test(s))return piadas[Math.floor(Math.random()*piadas.length)];
+ const c=calc(s);if(c)return c;
+ if(/lembrete|lembra|anota/.test(s)){
+   if(/lista|quais|mostra|ver/.test(s)){const r=reminders();return r.length?'Seus lembretes, senhor: '+r.join('; ')+'.':'Nenhum lembrete guardado, senhor.';}
+   if(/apaga|limpa|remove/.test(s)){saveReminders([]);return 'Lembretes apagados, senhor.';}
+   const t=q.replace(/.*(lembrete|lembra|anota)( de| que)?\s*/i,'').trim();
+   if(t){const r=reminders();r.push(t);saveReminders(r);return 'Anotado, senhor: '+t+'.';}
+ }
+ if(/jm|loja|camisa|kit|shorts|conjunto|legging|preco|promocao|dry/.test(s)){
+   if(/kit/.test(s))return 'O kit camisa + shorts está R$ 72,90 na promoção, senhor.';
+   if(/conjunto|legging|feminino/.test(s))return 'Conjunto top + short R$ 75,90 e top + legging R$ 65,90, sem desconto, tamanhos M e G, senhor.';
+   if(/shorts|bermuda/.test(s))return 'Shorts Dri Fit R$ 33,92 na promoção, senhor. O shorts 2 em 1 é R$ 39,90, fora da promoção.';
+   if(/calca/.test(s))return 'Calça elastano R$ 48,90, fora da promoção, senhor.';
+   if(/promocao|desconto|ate quando/.test(s))return 'Promoção de 15% OFF + frete grátis até 31 de dezembro, senhor. Camisa R$ 38,17, shorts R$ 33,92 e kit R$ 72,90.';
+   if(/camisa|dry/.test(s))return 'Camisa dry-fit R$ 38,17 na promoção até 31 de dezembro, senhor. Preto, azul marinho, cinza e branco.';
+   if(/instagram/.test(s))return 'O Instagram da JM é @jmimports.sports, senhor.';
+   return 'JM Imports, senhor: camisa R$ 38,17, shorts R$ 33,92, kit R$ 72,90, tudo com 15% OFF + frete grátis até 31 de dezembro. Conjuntos femininos R$ 75,90 e R$ 65,90.';
+ }
+ for(const k in sites){if(s.includes('abrir '+k)||s.includes('abre '+k)){window.open(sites[k],'_blank');return 'Abrindo, senhor.';}}
+ if(/pesquisar|pesquisa|busca|procura|google/.test(s)){const term=q.replace(/.*(pesquisar|pesquisa|busca|procura)( no google)?\s*/i,'').trim();if(term){window.open('https://google.com/search?q='+encodeURIComponent(term),'_blank');return 'Pesquisando '+term+', senhor.';}}
+ if(/youtube|video|musica/.test(s)){const term=q.replace(/.*(youtube|video|musica)\s*/i,'').trim();window.open('https://youtube.com/results?search_query='+encodeURIComponent(term||'treino'),'_blank');return 'Abrindo o YouTube, senhor.';}
  return null;
 }
 async function askClaude(q){
  const key=localStorage.getItem('jarvis_anthropic_key');if(!key)return null;
  history.push({role:'user',content:q});
- const r=await fetch('https://api.anthropic.com/v1/messages',{method:'POST',headers:{'content-type':'application/json','x-api-key':key,'anthropic-version':'2023-06-01','anthropic-dangerous-direct-browser-access':'true'},body:JSON.stringify({model:'claude-haiku-4-5',max_tokens:500,system:'Você é J.A.R.V.I.S., assistente pessoal inteligente, educado e levemente irônico, inspirado no JARVIS do Homem de Ferro. Responda em português, curto e direto, chamando o usuário de senhor.',messages:history})});
+ const r=await fetch('https://api.anthropic.com/v1/messages',{method:'POST',headers:{'content-type':'application/json','x-api-key':key,'anthropic-version':'2023-06-01','anthropic-dangerous-direct-browser-access':'true'},body:JSON.stringify({model:'claude-haiku-4-5',max_tokens:500,system:'Você é J.A.R.V.I.S. Responda em português, curto e direto, chamando o usuário de senhor.',messages:history})});
  const data=await r.json();if(!r.ok)throw new Error(data.error?.message||'erro na API');
  const text=data.content[0].text;history.push({role:'assistant',content:text});return text;
 }
 async function handle(q){if(!q.trim())return;add(q,'me');statusEl.textContent='Processando...';
  let a=await localAnswer(q);
- if(!a){try{a=await askClaude(q);}catch(e){a='Erro ao falar com a IA: '+e.message;}}
- if(!a)a='Entendi, senhor. Para respostas inteligentes, adicione sua chave Anthropic abaixo. Por ora respondo hora, data, abro sites e pesquiso no Google.';
+ if(!a){try{a=await askClaude(q);}catch(e){a=null;}}
+ if(!a)a='Isso eu ainda não sei responder sozinho, senhor. Posso pesquisar no Google: é só dizer "pesquisa" e o assunto. Ou peça hora, conta, lembrete, piada ou preço da JM.';
  statusEl.textContent='Toque no círculo e fale, senhor.';speak(a);}
 document.getElementById('send').onclick=()=>{const i=document.getElementById('txt');handle(i.value);i.value='';};
 document.getElementById('txt').addEventListener('keydown',e=>{if(e.key==='Enter')document.getElementById('send').click();});
@@ -56,5 +88,5 @@ orb.onclick=()=>{if(!SR){speak('Seu navegador não suporta reconhecimento de voz
  rec.onend=()=>orb.classList.remove('listening');
  rec.onerror=()=>{statusEl.textContent='Não consegui ouvir. Tente de novo, senhor.';};
  rec.onresult=e=>handle(e.results[0][0].transcript);rec.start();};
-speak('Sistemas online. Em que posso ajudar, senhor?');
+speak('Sistemas online, sem chave e sem token. Em que posso ajudar, senhor?');
 </script></body></html>
