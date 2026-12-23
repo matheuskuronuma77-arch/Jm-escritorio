@@ -1,66 +1,13 @@
 {
-  "atualizadoEm": "2026-12-22",
+  "atualizadoEm": "2026-12-23",
   "origem": "Pesquisa diária do Alfred das 9h",
   "tendencias": [
-    {
-      "id": "shorts-2em1-tiktok-dezembro-2026-12-22",
-      "titulo": "Shorts 2 em 1 secagem rápida é o item de moda masculina mais vendido de dezembro no TikTok Shop Brasil",
-      "fonte": "TikTok Shop Brasil via SoldTrack, dezembro até 21/12/2026",
-      "data": "2026-12-21",
-      "nota": 92,
-      "justificativa": "Cerca de 22.178 vendas estimadas de 1 a 21/12, 1º na moda masculina. JM tem shorts 2 em 1 marinho/preto R$39,90 fora da promoção. Estimativa de terceiros.",
-      "status": "Selecionada",
-      "exemplo": false
-    },
-    {
-      "id": "busca-presente-pico-vespera-2026-12-22",
-      "titulo": "Busca por presente concentra em 20 a 24/12, com pico na véspera de Natal",
-      "fonte": "Google Trends analisado pela ProspectIA, publicado 16/12/2026",
-      "data": "2026-12-16",
-      "nota": 90,
-      "justificativa": "24/12 foi o pico em 4 dos 5 anos analisados; 21% a 30% do interesse da temporada cabe em 20-24/12. Volume de roupa de academia no Trends: não encontrei.",
-      "status": "Selecionada",
-      "exemplo": false
-    },
-    {
-      "id": "legging-bolsos-tiktok-2026-12-22",
-      "titulo": "Legging cintura alta com bolsos laterais entre os esportivos mais vendidos do TikTok Shop Brasil",
-      "fonte": "TikTok Shop Brasil via TokConnect, 12 a 18/12/2026",
-      "data": "2026-12-18",
-      "nota": 84,
-      "justificativa": "Cerca de R$258 mil e 9 mil unidades estimadas na semana. JM tem top+legging preto/marrom R$65,90 M/G; não confirmar bolso na peça JM.",
-      "status": "Selecionada",
-      "exemplo": false
-    },
-    {
-      "id": "kit-dryfit-revezamento-instagram-2026-12-22",
-      "titulo": "Kit dry-fit para revezar na semana domina vitrines de 21 e 22/12",
-      "fonte": "Instagram @achadinhos_dagrasiele_mariia e @corefitof 21/12/2026; @afiliadadashopee46 22/12/2026",
-      "data": "2026-12-22",
-      "nota": 82,
-      "justificativa": "Kit 5 camisetas dryfit, conjuntos masculinos e kit camisa+shorts em 2 dias. Ângulo de revezamento para o kit JM R$72,90 na promo.",
-      "status": "Selecionada",
-      "exemplo": false
-    },
-    {
-      "id": "calca-jogger-elastano-tiktok-2026-12-22",
-      "titulo": "Calça jogger elastano de academia entre os mais vendidos masculinos de dezembro",
-      "fonte": "TikTok Shop Brasil via SoldTrack, dezembro até 21/12/2026",
-      "data": "2026-12-21",
-      "nota": 80,
-      "justificativa": "Cerca de 13.798 vendas estimadas, 6º na moda masculina. JM tem calça elastano preto/marinho R$48,90 fora da promoção.",
-      "status": "Selecionada",
-      "exemplo": false
-    },
-    {
-      "id": "kit-dryfit-youtube-2026-12-22",
-      "titulo": "Vídeos curtos de kit shorts e camisetas dry-fit secagem rápida na semana de 16/12",
-      "fonte": "YouTube Shorts, cerca de 16/12/2026",
-      "data": "2026-12-16",
-      "nota": 74,
-      "justificativa": "Kit 3 shorts secagem rápida e kit camisetas dry-fit. Visualizações: não encontrei. Adaptar só como carrossel, Reels cancelados.",
-      "status": "Aguardando análise",
-      "exemplo": false
-    }
+    {"id": "short-feminino-2em1-tiktok-2026-12-23", "titulo": "Short esportivo feminino 2 em 1 com forro interno cresce 60% no TikTok Shop Brasil", "fonte": "TikTok Shop Brasil via TokConnect, 12 a 18/12/2026", "data": "2026-12-18", "nota": 88, "justificativa": "Cerca de R$206 mil e 6,2 mil unidades estimadas, +60% vs semana anterior. JM não tem esse modelo feminino; tem top+short R$75,90 M/G. Estimativa de terceiros.", "status": "Selecionada", "exemplo": false},
+    {"id": "kit-3-conjuntos-dryfit-instagram-2026-12-23", "titulo": "Kit 3 conjuntos dry fit masculino domina vitrines do Instagram em 22 e 23/12", "fonte": "Instagram, posts de 22/12/2026 à noite e 23/12/2026 05:49", "data": "2026-12-23", "nota": 86, "justificativa": "Kit 3 conjuntos e conjunto camiseta+short em vários posts em menos de 1 dia. Ângulo de revezamento na semana.", "status": "Selecionada", "exemplo": false},
+    {"id": "legging-bolso-shopee-2026-12-23", "titulo": "Legging com bolso é a peça fitness feminina mais vendida da Shopee em conferência de 23/12", "fonte": "Google (busca web) FitnessX, conferência de 23/12/2026", "data": "2026-12-23", "nota": 82, "justificativa": "7,4 mil vendidos, nota 4,9, R$49,99; 202 peças e 232,9 mil vendidos somando a página. Volume no Google Trends: não encontrei.", "status": "Selecionada", "exemplo": false},
+    {"id": "regata-compressao-tiktok-2026-12-23", "titulo": "Regata de compressão em poliamida feminina vende cerca de 7 mil unidades na semana no TikTok Shop Brasil", "fonte": "TikTok Shop Brasil via TokConnect, 12 a 18/12/2026", "data": "2026-12-18", "nota": 80, "justificativa": "Cerca de R$217 mil estimados; conjunto short com bolso e regata cerca de R$161 mil e 2,5 mil unidades. JM não tem regata.", "status": "Aguardando análise", "exemplo": false},
+    {"id": "kit-3-bermudas-dryfit-youtube-2026-12-23", "titulo": "Kit com 3 bermudas dry fit preto, marinho e cinza em vídeo curto do YouTube", "fonte": "YouTube Shorts, cerca de 17/12/2026", "data": "2026-12-17", "nota": 78, "justificativa": "Mesmas 3 cores do shorts Dri Fit JM. Visualizações: não encontrei.", "status": "Selecionada", "exemplo": false},
+    {"id": "verao-tecido-nao-marca-suor-2026-12-23", "titulo": "Verão fitness: tecido que não marca suor vira tema de conteúdo em 21/12", "fonte": "Google (busca web) Aguerrida, cerca de 21/12/2026", "data": "2026-12-21", "nota": 76, "justificativa": "Dryfit e poliamida secam rápido e não grudam no corpo no verão. Ângulo para a camisa dry-fit JM.", "status": "Selecionada", "exemplo": false},
+    {"id": "conjunto-calca-tiktok-2026-12-23", "titulo": "Conjunto com calça lançado em dezembro cresce 27% no TikTok Shop Brasil", "fonte": "TikTok Shop Brasil via TokConnect, 12 a 18/12/2026", "data": "2026-12-18", "nota": 74, "justificativa": "Cerca de R$227 mil e 1,3 mil unidades estimadas, +27%. Ângulo para a calça elastano JM R$48,90.", "status": "Selecionada", "exemplo": false}
   ]
 }
