@@ -1,75 +1,75 @@
 {
-  "atualizadoEm": "2026-12-29",
+  "atualizadoEm": "2026-12-30",
   "origem": "Pesquisa diária do Alfred das 9h",
   "tendencias": [
     {
-      "id": "academia-janeiro-google-2026-12-29",
-      "titulo": "Busca por academia em janeiro é 1,8x a de outubro: 1,5 milhão contra 823 mil buscas mensais no Brasil",
-      "fonte": "Google Trends/Google Ads via Loocro, consulta de 26/12/2026",
-      "data": "2026-12-26",
-      "nota": 92,
-      "justificativa": "Janeiro é o mês mais forte de busca por academia no Brasil. Em 29/12 a janela já está aberta e a promo JM vai até 31/12.",
-      "status": "Selecionada",
-      "exemplo": false
-    },
-    {
-      "id": "camiseta-tech-99-tiktok-2026-12-29",
-      "titulo": "Camiseta tech premium de R$ 99 vendeu cerca de 14,8 mil unidades em dezembro no TikTok Shop Brasil",
-      "fonte": "TikTok Shop Brasil via SoldTrack, dezembro até 28/12/2026",
-      "data": "2026-12-28",
-      "nota": 88,
-      "justificativa": "Camisa técnica premium vende mesmo cara. A dry-fit JM a R$ 44,90 tem espaço de preço. Estimativa de terceiros.",
-      "status": "Selecionada",
-      "exemplo": false
-    },
-    {
-      "id": "kit-camisetas-dryfit-instagram-2026-12-29",
-      "titulo": "Kit de 3 a 5 camisetas dry-fit domina as vitrines de academia entre 26 e 29/12",
-      "fonte": "Instagram, posts públicos de 26 a 29/12/2026",
+      "id": "moda-masculina-tiktok-dezembro-2026-12-30",
+      "titulo": "Moda masculina no TikTok Shop Brasil soma cerca de 413 mil unidades de 1 a 29/12, preço típico R$ 39,99",
+      "fonte": "TikTok Shop Brasil via SoldTrack, dados até 29/12/2026",
       "data": "2026-12-29",
-      "nota": 85,
-      "justificativa": "Ao menos 7 vitrines recentes de kit dry-fit, nas cores preto, marinho e cinza, as mesmas da camisa JM. Volume de venda: não encontrei.",
+      "nota": 90,
+      "justificativa": "Faixa R$ 20–40 com 38% das vendas da moda masculina em dezembro. Camisa dry-fit JM a R$ 44,90 está perto da faixa que mais vende. Estimativa de terceiros.",
       "status": "Selecionada",
       "exemplo": false
     },
     {
-      "id": "corda-de-pular-tiktok-2026-12-29",
-      "titulo": "Corda de pular é o 2º produto mais vendido da semana de 21 a 28/12 no TikTok Shop Brasil",
+      "id": "moda-fitness-google-trends-78-2026-12-30",
+      "titulo": "Busca por moda fitness tem média de 78 pontos no Google Trends Brasil",
+      "fonte": "Google Trends via denisgastardelli.com/moda-fitness, conferido em 30/12/2026",
+      "data": "2026-12-30",
+      "nota": 89,
+      "justificativa": "Média de 78 pontos nos últimos 12 meses no Brasil; academias relatam até 30% mais alunos novos em janeiro. Janela de janeiro já aberta.",
+      "status": "Selecionada",
+      "exemplo": false
+    },
+    {
+      "id": "kits-dryfit-instagram-2026-12-30",
+      "titulo": "Kits de 3 a 6 camisetas dry-fit dominam posts públicos de 29/12 no Instagram",
+      "fonte": "Instagram, posts públicos de 29/12/2026 conferidos em 30/12/2026",
+      "data": "2026-12-29",
+      "nota": 86,
+      "justificativa": "Ao menos 6 vitrines de kit dry-fit em 29/12, mais gancho algodão x dry-fit. Volume de venda: não encontrei.",
+      "status": "Selecionada",
+      "exemplo": false
+    },
+    {
+      "id": "kit4-dryfit-youtube-2026-12-30",
+      "titulo": "Kit 4 camisetas dry-fit por R$ 64,90 com mais de 50 mil vendidos circula em Shorts",
+      "fonte": "YouTube Shorts, conferido em 30/12/2026",
+      "data": "2026-12-30",
+      "nota": 84,
+      "justificativa": "Kit anunciado como mais vendido, nota 4,7 e mais de 50 mil vendidos. Visualizações: não encontrei.",
+      "status": "Selecionada",
+      "exemplo": false
+    },
+    {
+      "id": "bermudas-dryfit-tiktok-semana-2026-12-30",
+      "titulo": "Kit bermudas dry fit vende cerca de 10,9 mil unidades na semana de 21 a 28/12 no TikTok Shop Brasil",
       "fonte": "TikTok Shop Brasil via SoldTrack, semana de 21 a 28/12/2026",
       "data": "2026-12-28",
-      "nota": 84,
-      "justificativa": "Cerca de 14,6 mil unidades estimadas a R$ 19,80. Sinal de cardio e treino em casa na virada do ano. A JM não vende corda.",
-      "status": "Aguardando análise",
-      "exemplo": false
-    },
-    {
-      "id": "kit-4-dryfit-youtube-2026-12-29",
-      "titulo": "Kit 4 camisetas dry-fit por R$ 79,98 com 12,3 mil avaliações é vendido como foco de janeiro",
-      "fonte": "YouTube Shorts, preço conferido em 25/12/2026",
-      "data": "2026-12-25",
       "nota": 83,
-      "justificativa": "Nota 4,9 e chamada para janeiro no foco. Visualizações do vídeo: não encontrei.",
-      "status": "Selecionada",
-      "exemplo": false
-    },
-    {
-      "id": "ufmg-poliester-branco-2026-12-29",
-      "titulo": "Estudo da UFMG: camisa de poliéster branca deu sensação de esforço menor em corrida de 10 km no sol",
-      "fonte": "Google, blog Runtra citando estudo da UFMG, atualizado em 28/12/2026",
-      "data": "2026-12-28",
-      "nota": 80,
-      "justificativa": "Ângulo de autoridade para tecido leve no calor de janeiro, contra algodão pesado de suor.",
-      "status": "Selecionada",
-      "exemplo": false
-    },
-    {
-      "id": "azul-luminoso-wgsn-2027-2026-12-29",
-      "titulo": "Azul luminoso é a cor do ano 2027 da WGSN e tecido de secagem rápida vira padrão do verão fitness",
-      "fonte": "Google, WGSN x Coloro via useepulari.com.br, guia de 09/12/2026",
-      "data": "2026-12-09",
-      "nota": 78,
-      "justificativa": "A JM não tem azul luminoso; o marinho é a cor azul mais próxima do estoque. Volume de venda: não encontrei.",
+      "justificativa": "5º mais vendido da semana. Foco atual da JM é camisa. Estimativa de terceiros.",
       "status": "Aguardando análise",
+      "exemplo": false
+    },
+    {
+      "id": "verao-el-nino-calor-2026-12-30",
+      "titulo": "Verão 2026/2027 sob El Niño vai até 20/03/2027 com calor acima da média",
+      "fonte": "Agência Brasil/EBC, 21/12/2026, conferido em 30/12/2026",
+      "data": "2026-12-21",
+      "nota": 81,
+      "justificativa": "Calor prolongado sustenta camisa leve que seca rápido e cor clara no sol.",
+      "status": "Selecionada",
+      "exemplo": false
+    },
+    {
+      "id": "pessoa-real-dryfit-instagram-2026-12-30",
+      "titulo": "Pessoa real de dry-fit gera 60 curtidas em 29/12, vitrines de kit ficam entre 1 e 5",
+      "fonte": "Instagram, posts públicos de 28 e 29/12/2026 conferidos em 30/12/2026",
+      "data": "2026-12-29",
+      "nota": 80,
+      "justificativa": "Rosto e corpo real param mais o dedo que foto de produto sozinha.",
+      "status": "Selecionada",
       "exemplo": false
     }
   ]
